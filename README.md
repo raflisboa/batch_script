@@ -1,17 +1,40 @@
-# Batch Script
+# Batch Scripts — Automação e Diagnóstico
 
-This repository was made for my public batchfile scripts.
-Feel free to fork, clone or wharever you want!
+**Status:** Arquivado / Referência · **Stack:** Batchfile | PowerShell (Windows) · **Licença:** MIT
 
-* [Blog](https://raflisboa.github.io/site/)
-* [Twitter @raf_lisboa](https://twitter.com/raf_lisboa)
+## Objetivo
 
-## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+Reunir scripts públicos em Batchfile para automação de tarefas e coleta de informações de hardware e rede em ambientes Windows.
 
-Please make sure to update tests as appropriate.
+## Arquitetura e tecnologias
 
-Well, last but no least, I need to thanks this project. It was very simple to create this README file with this one: https://www.makeareadme.com/
+- **Linguagens:** Batch Script (`.bat`) e integração pontual com PowerShell.
+- **Plataforma:** Microsoft Windows.
 
-## License
-[MIT](https://choosealicense.com/licenses/mit/)
+## Estrutura do repositório
+
+```text
+.
+├── automatic_wifi_connector/         # Script para conexão automática de Wi-Fi
+├── find_cpu_frequence/               # Script para verificação de frequência da CPU
+├── powershell_batchfile_integrated/  # Exemplos integrando Batchfile e PowerShell
+├── .gitattributes                    # Atributos Git
+├── find-hardware.bat                 # Coleta básica de informações de hardware
+├── LICENSE                           # Licença MIT
+└── README.md                         # Documentação do repositório
+```
+
+## Como executar e publicar
+
+Execute o script desejado em um prompt de comando (`cmd.exe`) no Windows, revisando previamente o conteúdo de cada arquivo `.bat`.
+
+## Links úteis
+
+- **Portfólio:** [raflisboa.github.io/site](https://raflisboa.github.io/site/)
+
+## Licença e contato
+
+Distribuído sob a licença **MIT** (consulte `LICENSE`).
+
+- **E-mail:** rafael.lisboa0@gmail.com
+- **LinkedIn:** [linkedin.com/in/raflisboa](https://www.linkedin.com/in/raflisboa/)
